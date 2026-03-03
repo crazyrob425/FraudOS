@@ -65,6 +65,34 @@ Although the GUI is not open source for AME Wizard, AME Wizard's entire backend 
 ### 🔒 Legal Compliance
 As Atlas doesn't redistribute a modified Windows ISO, it complies with the [Microsoft Windows Usage Terms](https://www.microsoft.com/content/dam/microsoft/usetm/documents/windows/11/oem-(pre-installed)/UseTerms_OEM_Windows_11_English.pdf). In addition, Atlas does not alter activation in Windows.
 
+## 🔌 Recommended Third-Party Integrations
+
+The following open-source projects pair exceptionally well with this playbook and are recommended for installation after setup:
+
+### 1. 📦 [Scoop](https://github.com/ScoopInstaller/Scoop)
+A command-line package manager for Windows that lets you install, update, and manage hundreds of popular programs (developer tools, utilities, media apps, and more) without touching the registry or requiring admin rights. Scoop is ideal for quickly bootstrapping a clean FraudOS environment with only the software you actually want.
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+```
+
+### 2. 🛠️ [Microsoft PowerToys](https://github.com/microsoft/PowerToys)
+An open-source set of power-user utilities maintained by Microsoft. Highlights include FancyZones (advanced window management), PowerRename, PowerToys Run (fast app/file launcher), a Color Picker, an Image Resizer, and much more. PowerToys restores productive features that are stripped from a lean Windows install and integrates seamlessly with FraudOS's minimal footprint.
+
+```powershell
+winget install --id Microsoft.PowerToys -e --source winget
+```
+
+### 3. 🚀 [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
+A fast, lightweight, and extensible search and application launcher for Windows. It replaces the functionality lost when removing Cortana and the bloated Windows Search service, offering file search, app launching, web queries, calculator, and a rich plugin ecosystem — all from a single keyboard shortcut.
+
+```powershell
+winget install --id FlowLauncher.FlowLauncher -e --source winget
+```
+
+---
+
 ## 🎨 Brand kit
 Want to create your own Atlas wallpaper with some original creative designs? Visit our [Branding Kit on Docs](https://docs.atlasos.net/branding/) and share your creations on our [GitHub Discussions](https://github.com/Atlas-OS/Atlas/discussions/categories/community-artwork)!
 
